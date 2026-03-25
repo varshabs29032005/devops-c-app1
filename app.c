@@ -1,21 +1,18 @@
 #include <stdio.h>
 
-void greetUser() {
-    char name[50];
-    printf("Enter your name: ");
-    scanf("%s", name);
-    printf("Hello %s!\n", name);
-}
+void menu() {
+    int choice;
+    printf("1. Say Hello\n2. Exit\n");
+    scanf("%d", &choice);
 
-void addNumbers() {
-    int a, b;
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
-    printf("Sum = %d\n", a + b);
+    if(choice == 1)
+        printf("Hello User!\n");
+    else
+        printf("Exiting...\n");
 }
 
 int main() {
-    greetUser();
-    addNumbers();
+    printf("Welcome to DevOps C App\n");
+    menu();
     return 0;
 }
